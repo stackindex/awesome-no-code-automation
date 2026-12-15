@@ -86,6 +86,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Langflow](https://github.com/langflow-ai/langflow) - Connects models, data sources and agent tools on a canvas and exposes flows through an API.
 - [Lindy](https://www.lindy.ai/) - Connects a team’s business tools to an assistant that handles recurring tasks such as client reporting.
 - [MindStudio](https://www.mindstudio.ai/) - Builds AI workflows from prompts, data inputs and actions without requiring a custom application.
+- [SocialMCP](https://getsocialmcp.com/) - Lets you schedule posts through a connected AI assistant and review them on a calendar before publication.
 - [Zapier Agents](https://zapier.com/agents) - Gives an agent instructions and access to selected actions in connected apps.
 
 ## Templates
