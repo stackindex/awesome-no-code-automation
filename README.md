@@ -57,6 +57,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Formstack](https://www.formstack.com/) - Uses submitted data to populate documents and send them for electronic signatures.
 - [Jotform](https://www.jotform.com/) - Collects responses through drag-and-drop forms and routes them to approval workflows.
 - [Paperform](https://paperform.com/) - Combines surveys, payment collection and automated responses in a document-style editor.
+- [PickPDF](https://pickpdf.app/) - Turns a static PDF into a reusable form by letting you place text fields, checkboxes and dropdowns visually.
 - [Tally](https://tally.so/) - Creates forms with conditional questions and sends responses to connected tools through integrations or webhooks.
 - [Typeform](https://www.typeform.com/) - Collects answers one question at a time and triggers follow-up actions based on responses.
 
