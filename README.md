@@ -30,6 +30,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Integrately](https://integrately.com/) - Provides preconfigured automations for common app pairs that you can customize and activate.
 - [Make](https://help.make.com/create-your-first-scenario) - Connects app modules on a visual canvas where you can branch scenarios and transform records.
 - [Microsoft Power Automate](https://www.microsoft.com/en-us/power-platform/products/power-automate) - Combines cloud flows, approval requests and desktop actions for tasks across business systems.
+- [Plandalf Automations](https://plandalf.com/products/automations) - Runs steps after a checkout is paid, refunded or abandoned, such as emailing the buyer, tagging them in Kit or enrolling them in a Teachable course.
 - [Workato](https://www.workato.com/) - Combines business applications and approval steps into reusable automation recipes for teams.
 - [Zapier](https://zapier.com/workflows) - Turns events such as a new lead or form response into a sequence of actions across connected apps.
 - [Zoho Flow](https://www.zoho.com/flow/) - Connects Zoho products and external apps with a visual builder for conditional workflows.
