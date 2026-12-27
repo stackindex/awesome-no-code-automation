@@ -89,6 +89,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Lindy](https://www.lindy.ai/) - Connects a team’s business tools to an assistant that handles recurring tasks such as client reporting.
 - [MindStudio](https://www.mindstudio.ai/) - Builds AI workflows from prompts, data inputs and actions without requiring a custom application.
 - [SocialMCP](https://getsocialmcp.com/) - Lets you schedule posts through a connected AI assistant and review them on a calendar before publication.
+- [Sofia](https://www.sofia-post.com/en/integrations/whatsapp) - Turns a photo sent over WhatsApp into a social post that the sender can review and schedule in the same chat.
 - [Zapier Agents](https://zapier.com/agents) - Gives an agent instructions and access to selected actions in connected apps.
 
 ## Templates
