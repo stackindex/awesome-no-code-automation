@@ -80,6 +80,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Axiom.ai](https://axiom.ai/) - Builds browser bots that click, enter data and transfer results to spreadsheets.
 - [Bardeen](https://www.bardeen.ai/) - Collects lead details from web pages and enriches prospect records for a sales workflow.
 - [Browse AI](https://www.browse.ai/) - Extracts selected fields from web pages and checks them on a schedule for changes.
+- [Dropify](https://dropify.cloud/) - Watches official artist and brand merch stores and posts drops and restocks to your Discord server through its bot.
 
 ## AI Automation
 
